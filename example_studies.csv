@@ -1,0 +1,7 @@
+author,year,effect,ci_lower,ci_upper,subgroup
+Smith,2018,1.45,0.98,2.14,RCTs
+Jones,2020,1.82,1.21,2.73,RCTs
+Patel,2021,1.56,1.10,2.22,RCTs
+Lee,2019,0.95,0.61,1.47,Cohorts
+Chen,2022,1.23,0.87,1.74,Cohorts
+Garcia,2020,1.67,1.09,2.56,Cohorts

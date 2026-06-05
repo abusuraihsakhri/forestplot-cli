@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "forestplot-cli"
+version = "0.1.0"
+description = "Generate publication-ready forest plots from a CSV — no R, no RevMan required."
+authors = [{ name = "Abu Suraih" }]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["forest-plot", "meta-analysis", "systematic-review", "EBM", "statistics", "matplotlib"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+dependencies = [
+    "click>=8",
+    "matplotlib>=3.7",
+]
+
+[project.scripts]
+forestplot = "forestplot.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/your-username/forestplot-cli"
+Issues   = "https://github.com/your-username/forestplot-cli/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["forestplot*"]
